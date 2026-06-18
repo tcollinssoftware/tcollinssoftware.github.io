@@ -1,0 +1,235 @@
+body {
+    margin: 0;
+    padding-left: 6%;
+    padding-right: 6%;
+    background-color: #e4f3ff;
+    overflow-x: hidden;
+    font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+}
+
+/* HEADER AREA */
+.topgraphic {
+    background-color: #12a2fe;
+    position: fixed;
+    top: 0;
+    right: 6%;
+    z-index: 999;
+
+    height: 60px;
+    width: max-content;
+
+    display: flex;
+    flex-direction: column;
+
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+/* NAV INSIDE HEADER */
+.topnav {
+    background-color: #FFFFFF;
+
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+
+    height: 80%;
+}
+
+/* LINKS */
+.topnav a {
+    display: block;
+    color: #12a2fe;
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none;
+    font-size: 17px;
+    font-weight: bold;
+}
+
+.topnav a:hover {
+    background: linear-gradient(
+        to bottom,
+        #FFFFFF,
+        #12a2fe
+    );
+    color: #FFFFFF;
+}
+
+.topnav a.active {
+    background-color: #04AA6D;
+    color: #FFFFFF;
+}
+
+.topnav .icon {
+    display: none;
+}
+
+.dropdown {
+    position: relative;
+    list-style: none;
+}
+
+.dropdown-menu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+
+    list-style: none;
+    margin: 0;
+    padding: 0;
+
+    min-width: 250px;
+
+    background-color: #FFFFFF;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+
+    z-index: 100;
+}
+
+.dropdown:hover .dropdown-menu {
+    display: block;
+}
+
+.dropdown-menu li {
+    display: block;
+}
+
+.dropdown-menu a {
+    display: block;
+    color: #12a2fe;
+    padding: 14px 16px;
+    white-space: nowrap;
+    text-decoration: none;
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+}
+
+.namecontainer {
+    position: relative;
+
+    width: 100vw;
+    height: 500px;
+
+    margin-left: calc(50% - 50vw);
+}
+
+.namecontainer img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.nameinfo {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    margin: 0;
+    color: #FFFFFF;
+    text-align: center;
+    font-size: 64pt;
+}
+
+.nameoverlay {
+    margin: 0;
+    color: #FFFFFF;
+    text-align: center;
+    padding: 25px;
+    border-style: solid;
+    border-width: 5px;
+    font-size: 64pt;
+}
+
+.namedesc {
+    margin: 0;
+    color: #FFFFFF;
+    text-align: center;
+    padding: 25px;
+    font-size: 24pt;
+}
+
+/* CARDS */
+.card {
+    background-color: #FFFFFF;
+    box-shadow: 0 4px 8px 0 rgba(0,0,0,0.2);
+    transition: 0.3s;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    border-radius: 10px;
+    color: #424242;
+}
+
+.card img {
+    background-color: #cecece;
+    width: 100%;
+    aspect-ratio: 8/6;
+    object-fit: cover;
+    display: block;
+    border-radius: 10px;
+}
+
+.card:hover {
+    box-shadow: 0 8px 16px 0 rgba(0,0,0,0.2);
+}
+
+.container {
+    padding: 2px 16px;
+}
+
+.cardcontainer {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+    margin-top: 6%;
+    margin-bottom: 6%;
+}
+
+.card-link {
+    text-decoration: none;
+    color: inherit;
+    display: block;
+}
+
+.hero img {
+    width: 100%;
+    max-width: 1200px;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+    border-radius: 12px;
+    margin-top: 25px;
+    margin-bottom: 25px;
+}
+
+.content img {
+    width: 100%;
+    max-width: 800px;
+    height: auto;
+    display: block;
+    margin: 12px auto;
+    border-radius: 12px;
+    border-style: solid;
+    border-width: 1px;
+    border-color: #dadada;
+}
+
+.bodycard {
+    background-color: #FFFFFF;
+    box-shadow: 0 4px 8px 0 rgba(0,0,0,0.2);
+    transition: 0.3s;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    border-radius: 10px;
+    color: #424242;
+    padding: 25px;
+    margin-top: 25px;
+    margin-bottom: 25px;
+}

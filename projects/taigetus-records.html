@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <title>Taigetus</title>
+        <link rel="stylesheet" href="../styles.css">
+    </head>
+
+    <body>
+
+    <div class="page">
+
+        <div class="topgraphic">
+            <div class="topnav" role="navigation">
+                <a href="../index.html">Home</a>
+                <li class="dropdown">
+                    <a href="../index.html">Projects</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="symmetric.html">Symmetric IT Group</a></li>
+                        <li><a href="nutrient-viewer.html">Nutrient Viewer</a></li>
+                        <li><a href="krypto.html">Krypto in Azeroth</a></li>
+                        <li><a href="hyperdrive.html">Hyperdrive</a></li>
+                        <li><a href="taigetus-records.html">Taigetus Records</a></li>
+                        <li><a href="aomori-cider.html">Aomori Cider</a></li>
+                        <li><a href="coffee-break.html">Coffee Break</a></li>
+                        <li><a href="j-rock-tour.html">Tour Promotion</a></li>
+                    </ul>
+                </li>
+            </div>
+        </div>
+
+        <section class="hero">
+            <img
+                src="../assets/projects/taigetus-records/taigetushero.png"
+                alt="Taigetus Records Hero Image"
+            >
+        </section>
+
+        <div class="bodycard">
+            <h1>Taigetus Records</h1>
+
+            <section class="overview">
+                <h2>Brief</h2>
+                <p>Create a full-stack web application digital retail marketplace for the sale of vinyl records and record related products.</p>
+
+                <h2>Role</h2>
+                <p>Product Design, UI/UX Design, Frontend Development, Backend Development, Database Design, Authentication Implementation, Project Scoping, Testing/Validation</p>
+
+                <h2>Tools</h2>
+                <p>Next.js, React, TypeScript, Tailwind CSS, Prisma, Supabase, NextAuth</p>
+
+                <h2>Outcome</h2>
+                <p>Delivered a functional full-stack marketplace prototype featuring product browsing, user authentication, database backed inventory management, and responsive user interface design. Expanded initial concept into product while balancing feature scope, usability, and technical complexity.</p>
+            </section>
+
+            <section class="content">
+                <h2>The Project</h2>
+                <p>Ideated as a passion project, the initial MVP was a single page webapp that would display record data stored in a PostgreSQL database as cards communicating such data as album title, artist, release date, genre, stock, condition, and price. The scope would widen to include listing pages for the records with detailed descriptions and multiple images associated with the album. The MVP page was then turned into a home page with a carousel promotion element followed by a listing of featured listings, and the scope was expanded to allow for other pages for different categories and types of products facilitated by more nuanced API, leveraging the attribute 'type' on the products table to differentiate between records, merch, and hardware. Additionally, the table included attributes for markdown status and markdown price, as well as exclusivity to the platform. If a product was marked down, the formatting of the listing's pricing elements would be appropriately dashed and recolored to show the current deal for the product, and if the product were exclusive, a 'Taigetus Records Exclusive' sticker were shown overlaying the corner of the listing's album art.</p>
+
+                <img src="../assets/projects/taigetus-records/taigetussearch.png" alt="Searching Records">
+
+                <p>With the increase in scope and complexity of the database, a site-wide search was implemented taking user input for query across the products, allowing the user to search across album titles, artist names, release years, genres, and product type. Categorical pages were created to filter to their respective products.</p>
+
+                <p>The project would then grow to require user accounts, authentication, and role-based permissions to facilitate an admin dashboard in which a GUI would then be present to interact with the database to list and de-list products, as well as for the primary user group to browse and maintain a cart and proceed to checkout. The addition of user accounts meant the inclusion of registration and login pages, as well as a new table for user accounts, with authentication managed via Supabase and Next.js.</p>
+                
+                <img src="../assets/projects/taigetus-records/taigetusfooter.png" alt="Footer">
+
+                <p>The topmost navigation element as well as the footer of the page were implemented as components that would be included alongside each page as is standard with such sites, and the general flow and UX design were made with Jakob's Law in mind. The footer lists relevant information including office hours, contact email, phone number, links to relevant forms and policy information, and various programs.</p>
+
+
+            </section>
+        </div>
+
+        
+
+    </div>
+
+</body>
+</html>
